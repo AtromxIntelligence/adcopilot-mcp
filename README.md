@@ -11,7 +11,7 @@ of the stack those ads depend on — **Analytics, Search Console and Tag Manager
 tell you whether a conversion was even being counted when the money went out, and what people already search
 to find you without paying for it. It reads your account and acts on
 it — audits wasted spend, builds campaigns, and adjusts budgets, bids, keywords and negatives — **on your
-command**. It cannot delete campaigns, ads or keywords; it can take a negative keyword back out.
+command**. It never removes a campaign, ad or keyword in one step: where removal is offered, the first request removes nothing and shows what would go. No tool deletes an ad group or an asset, and a negative keyword or a location target can be taken back out.
 
 > Most AI ad tools make you open another platform. AdCopilot runs where you already are — the demo is a chat.
 
@@ -46,7 +46,7 @@ Claude — so a fresh sign-in reporting nothing connected is the server answerin
 ## Why AdCopilot
 
 - **Runs in the chat you already use.** No new dashboard, no extra tab — Claude, ChatGPT, Copilot, Gemini CLI, Codex or Cursor.
-- **Safe with a live account.** It cannot delete campaigns, ads or keywords; it can take a negative keyword back out. New campaigns arrive **paused** and AdCopilot **proposes each change first**. For a hard stop, set your AI client to ask before AdCopilot's write tools: Needs approval in Claude; in Cursor, set the run mode to Allowlist and keep them off the allowlist (Cursor's cloud agents never ask).
+- **Safe with a live account.** It never removes a campaign, ad or keyword in one step: where removal is offered, the first request removes nothing and shows what would go. No tool deletes an ad group or an asset, and a negative keyword or a location target can be taken back out. New campaigns arrive **paused** and AdCopilot **proposes each change first**. For a hard stop, set your AI client to ask before AdCopilot's write tools: Needs approval in Claude; in Cursor, set the run mode to Allowlist and keep them off the allowlist (Cursor's cloud agents never ask).
 - **Your login, your data.** It runs under your own Google sign-in. No password is shared; queries run live against your account (audit reads are cached for up to an hour, a saved audit's findings for 180 days), and your Google data is never used to train models.
 - **Built for teams.** Per-member Google sign-in: each teammate signs in as themselves, every change is attributed to them, and per-account access rules keep the right hands on the right accounts.
 
