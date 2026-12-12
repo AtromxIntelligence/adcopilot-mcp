@@ -56,7 +56,7 @@ Claude — so a fresh sign-in reporting nothing connected is the server answerin
 - **Build campaigns** — Search and Performance Max, with ad groups, responsive search ads and assets — each campaign created **paused**, for your review.
 - **Adjust everything, in plain language** — budgets, bids, keywords, negatives, geo, ad schedule and device bid adjustments.
 
-Every change is proposed first; where something should stop, it pauses rather than removes.
+Every change is proposed first. To stop something it pauses it, and a campaign, ad or keyword is removed only in two steps.
 
 ## Works in
 
