@@ -1,5 +1,7 @@
 # AdCopilot — the AI agent for Google Ads
 
+[![AdCopilot MCP connector](https://glama.ai/mcp/connectors/cloud.adcopilot.mcp/ad-copilot/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.adcopilot.mcp/ad-copilot)
+
 **Run your Google Ads from the chat you already use — Claude, ChatGPT, Gemini CLI, Codex or Cursor.**
 
 [adcopilot.cloud](https://adcopilot.cloud) · [Start free: 5-day Pro trial, no card to start](https://app.adcopilot.cloud/signup) · [Security](https://adcopilot.cloud/security) · [Tutorials](https://adcopilot.cloud/tutorials)
